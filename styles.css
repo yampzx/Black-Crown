@@ -1,0 +1,359 @@
+
+/* ==========================
+   CONFIGURACIÓN GENERAL
+========================== */
+
+:root {
+    --black: #101010;
+    --dark: #181818;
+    --gold: #c9a45c;
+    --white: #ffffff;
+    --gray: #aaaaaa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--black);
+    color: var(--white);
+}
+
+
+/* ==========================
+   ENCABEZADO
+========================== */
+
+.header {
+    width: 100%;
+    min-height: 80px;
+    padding: 20px 8%;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: #080808;
+    border-bottom: 1px solid #292929;
+}
+
+.logo {
+    color: var(--white);
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--gold);
+}
+
+.btn-header {
+    background-color: var(--gold);
+    color: var(--black);
+    padding: 12px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+
+/* ==========================
+   PRESENTACIÓN PRINCIPAL
+========================== */
+
+.hero {
+    min-height: 600px;
+    padding: 100px 10%;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.95),
+            rgba(0, 0, 0, 0.35)
+        ),
+        url("assets/images/hero.jpg")
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 68px);
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    color: var(--gray);
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+    max-width: 500px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: var(--gold);
+    color: var(--black);
+    padding: 16px 25px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--white);
+    transform: translateY(-3px);
+}
+
+
+/* ==========================
+   SERVICIOS
+========================== */
+
+.services {
+    padding: 100px 8%;
+    background-color: var(--dark);
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading h2,
+.about h2,
+.contact h2 {
+    font-size: 36px;
+    margin-bottom: 18px;
+}
+
+.section-heading > p:last-child {
+    color: var(--gray);
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.service-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.service-card {
+    background-color: #202020;
+    border: 1px solid #333;
+    padding: 15px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.service-card h3 {
+    font-size: 20px;
+    margin: 15px 0 10px;
+    color: #ffffff;
+}
+
+.service-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #bdbdbd;
+    margin-bottom: 12px;
+}
+
+.service-card span {
+    display: block;
+    font-size: 16px;
+    font-weight: bold;
+    color: #c9a45c;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: #c9a45c;
+}
+
+.service-card {
+    overflow: hidden;
+}
+
+.service-card img {
+    transition: transform 0.4s ease;
+}
+
+.service-card:hover img {
+    transform: scale(1.08);
+}
+
+
+/* ==========================
+   NOSOTROS
+========================== */
+
+.about {
+    padding: 110px 10%;
+    background-color: var(--black);
+}
+
+.about-content {
+    max-width: 700px;
+}
+
+.about h2 {
+    line-height: 1.3;
+}
+
+.about-content > p:last-child {
+    color: var(--gray);
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+
+/* ==========================
+   CONTACTO
+========================== */
+
+.contact {
+    padding: 100px 8%;
+    text-align: center;
+    background-color: var(--dark);
+}
+
+.contact-info {
+    margin: 30px 0;
+    color: var(--gray);
+    line-height: 2;
+}
+
+.contact .btn-primary {
+    margin-top: 10px;
+}
+
+
+/* ==========================
+   PIE DE PÁGINA
+========================== */
+
+.footer {
+    padding: 25px;
+    text-align: center;
+    background-color: #080808;
+    color: var(--gray);
+    font-size: 13px;
+}
+
+
+/* ==========================
+   DISEÑO RESPONSIVE
+========================== */
+
+@media (max-width: 850px) {
+
+    .header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .navbar {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .header {
+        padding: 20px 5%;
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .btn-header {
+        padding: 10px 12px;
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 520px;
+        padding: 80px 7%;
+    }
+
+    .services {
+        padding: 75px 7%;
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2,
+    .about h2,
+    .contact h2 {
+        font-size: 29px;
+    }
+
+    .about,
+    .contact {
+        padding: 75px 7%;
+    }
+
+}
+
